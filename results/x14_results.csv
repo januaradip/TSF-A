@@ -1,0 +1,53 @@
+kind,dataset,backbone,config,label,acc,comparison,diff,ci_low,ci_high
+x14,ucf101,farneback,sdmd_noent,SDMD without entropy,33.10443235530188,,,,
+x14,ucf101,farneback,sdmd_nomag,SDMD without magnitude statistics,28.823686792116295,,,,
+x14,ucf101,farneback,sdmd_nohist,SDMD without direction histogram,27.851600820476236,,,,
+x14,ucf101,farneback,sdmd_histonly,SDMD direction histogram only,27.11138856684206,,,,
+x14,ucf101,farneback,tsfA_noent,TSF-A without entropy,36.243645768304646,,,,
+x14,ucf101,farneback,sdmd,SDMD,34.70971194149648,,,,
+x14,ucf101,farneback,tsfA,TSF-A (proposed),37.304913939177744,,,,
+x14,ucf101,farneback,sdmd_noent,SDMD without entropy,,sdmd_noent - sdmd,-1.6052795861945968,-2.113658352212148,-1.1100874118300363
+x14,ucf101,farneback,sdmd_nomag,SDMD without magnitude statistics,,sdmd_nomag - sdmd,-5.8860251493801865,-6.679704700109483,-5.0720360570029595
+x14,ucf101,farneback,sdmd_nohist,SDMD without direction histogram,,sdmd_nohist - sdmd,-6.858111121020244,-8.160544621586482,-5.598387113447354
+x14,ucf101,farneback,sdmd_histonly,SDMD direction histogram only,,sdmd_histonly - sdmd,-7.59832337465442,-8.48832264250603,-6.71692081123878
+x14,ucf101,farneback,tsfA_noent,TSF-A without entropy,,tsfA_noent - sdmd_noent,3.1392134130027616,2.5085915364675024,3.7696578918889987
+x14,ucf101,farneback,tsfA,TSF-A (proposed),,tsfA - sdmd,2.5952019976812624,1.9915422696298561,3.1774533899172543
+x14,ucf101,raft,sdmd_noent,SDMD without entropy,28.886114331579414,,,,
+x14,ucf101,raft,sdmd_nomag,SDMD without magnitude statistics,25.131543743868722,,,,
+x14,ucf101,raft,sdmd_nohist,SDMD without direction histogram,23.68679211629359,,,,
+x14,ucf101,raft,sdmd_histonly,SDMD direction histogram only,23.133862481048784,,,,
+x14,ucf101,raft,tsfA_noent,TSF-A without entropy,31.365379470257736,,,,
+x14,ucf101,raft,sdmd,SDMD,30.821368054936233,,,,
+x14,ucf101,raft,tsfA,TSF-A (proposed),32.85472219744939,,,,
+x14,ucf101,raft,sdmd_noent,SDMD without entropy,,sdmd_noent - sdmd,-1.9352537233568168,-2.482557872964013,-1.3794852763911305
+x14,ucf101,raft,sdmd_nomag,SDMD without magnitude statistics,,sdmd_nomag - sdmd,-5.689824311067509,-6.394259786409558,-4.967164792173413
+x14,ucf101,raft,sdmd_nohist,SDMD without direction histogram,,sdmd_nohist - sdmd,-7.134575938642645,-8.267104284329733,-5.95872693512183
+x14,ucf101,raft,sdmd_histonly,SDMD direction histogram only,,sdmd_histonly - sdmd,-7.6875055738874485,-8.539632214116667,-6.874872387652929
+x14,ucf101,raft,tsfA_noent,TSF-A without entropy,,tsfA_noent - sdmd_noent,2.4792651386783215,1.8705095547274615,3.088013556348188
+x14,ucf101,raft,tsfA,TSF-A (proposed),,tsfA - sdmd,2.033354142513155,1.476292285404603,2.567909647760996
+x14,hmdb51,farneback,sdmd_noent,SDMD without entropy,17.515853925213207,,,,
+x14,hmdb51,farneback,sdmd_nomag,SDMD without magnitude statistics,14.869888475836431,,,,
+x14,hmdb51,farneback,sdmd_nohist,SDMD without direction histogram,14.585611196151325,,,,
+x14,hmdb51,farneback,sdmd_histonly,SDMD direction histogram only,13.754646840148698,,,,
+x14,hmdb51,farneback,tsfA_noent,TSF-A without entropy,18.91537284058605,,,,
+x14,hmdb51,farneback,sdmd,SDMD,18.456155696479335,,,,
+x14,hmdb51,farneback,tsfA,TSF-A (proposed),19.943144544062978,,,,
+x14,hmdb51,farneback,sdmd_noent,SDMD without entropy,,sdmd_noent - sdmd,-0.9403017712661277,-1.662742945232945,-0.2363050483351235
+x14,hmdb51,farneback,sdmd_nomag,SDMD without magnitude statistics,,sdmd_nomag - sdmd,-3.5862672206429025,-4.484912516526139,-2.6482742292123067
+x14,hmdb51,farneback,sdmd_nohist,SDMD without direction histogram,,sdmd_nohist - sdmd,-3.8705445003280103,-5.239759389393839,-2.4665794657646476
+x14,hmdb51,farneback,sdmd_histonly,SDMD direction histogram only,,sdmd_histonly - sdmd,-4.701508856330635,-5.737784825411256,-3.6986985539903308
+x14,hmdb51,farneback,tsfA_noent,TSF-A without entropy,,tsfA_noent - sdmd_noent,1.3995189153728411,0.487276167083521,2.2559343052144394
+x14,hmdb51,farneback,tsfA,TSF-A (proposed),,tsfA - sdmd,1.4869888475836452,0.6724811526159273,2.2361243897678484
+x14,hmdb51,raft,sdmd_noent,SDMD without entropy,14.454406297835117,,,,
+x14,hmdb51,raft,sdmd_nomag,SDMD without magnitude statistics,12.245790509512355,,,,
+x14,hmdb51,raft,sdmd_nohist,SDMD without direction histogram,12.901815001093375,,,,
+x14,hmdb51,raft,sdmd_histonly,SDMD direction histogram only,11.043078941613821,,,,
+x14,hmdb51,raft,tsfA_noent,TSF-A without entropy,16.466214738683576,,,,
+x14,hmdb51,raft,sdmd,SDMD,15.657117865733655,,,,
+x14,hmdb51,raft,tsfA,TSF-A (proposed),17.340914060791604,,,,
+x14,hmdb51,raft,sdmd_noent,SDMD without entropy,,sdmd_noent - sdmd,-1.2027115678985374,-1.957464799401566,-0.44434323346477816
+x14,hmdb51,raft,sdmd_nomag,SDMD without magnitude statistics,,sdmd_nomag - sdmd,-3.4113273562212996,-4.363873760320597,-2.5101024124114986
+x14,hmdb51,raft,sdmd_nohist,SDMD without direction histogram,,sdmd_nohist - sdmd,-2.7553028646402797,-4.18197432910548,-1.3915698253414301
+x14,hmdb51,raft,sdmd_histonly,SDMD direction histogram only,,sdmd_histonly - sdmd,-4.614038924119834,-5.662471800983628,-3.572908579958398
+x14,hmdb51,raft,tsfA_noent,TSF-A without entropy,,tsfA_noent - sdmd_noent,2.011808440848459,1.1789750834831751,2.8952033216405377
+x14,hmdb51,raft,tsfA,TSF-A (proposed),,tsfA - sdmd,1.683796195057949,0.8380506061905528,2.5702875358994888

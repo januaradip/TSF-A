@@ -1,0 +1,23 @@
+dataset,stage,device,ms,unit,backbone,gpu,cpu_threads
+ucf101,decode + resize,cpu,1.426425868008794,per frame,,none,8
+ucf101,flow farneback,cpu,3.9892543951670327,per flow pair,,none,8
+ucf101,SDMD 3x3,cpu,4.096625089645386,per position,farneback,none,8
+ucf101,confidence C (warp + C),cpu,3.9501540660858154,per position,farneback,none,8
+ucf101,TSF-A channel (C + cell means),cpu,4.069249391555786,per position,farneback,none,8
+ucf101,TSF blend + SDMD,cpu,10.399064779281616,per position,farneback,none,8
+ucf101,HOOF 3x3,cpu,1.4426319599151611,per position,farneback,none,8
+ucf101,MBH 3x3,cpu,2.3212928771972656,per position,farneback,none,8
+ucf101,forward-backward C,cpu,3.103231191635132,per position,farneback,none,8
+hmdb51,decode + resize,cpu,1.2948027062594059,per frame,,none,8
+hmdb51,flow farneback,cpu,3.8625988960266113,per flow pair,,none,8
+hmdb51,SDMD 3x3,cpu,2.0200588703155518,per position,farneback,none,8
+hmdb51,confidence C (warp + C),cpu,2.8949427604675293,per position,farneback,none,8
+hmdb51,TSF-A channel (C + cell means),cpu,3.4463517665863037,per position,farneback,none,8
+hmdb51,TSF blend + SDMD,cpu,9.3961763381958,per position,farneback,none,8
+hmdb51,HOOF 3x3,cpu,0.9017705917358398,per position,farneback,none,8
+hmdb51,MBH 3x3,cpu,1.8665649890899658,per position,farneback,none,8
+hmdb51,forward-backward C,cpu,0.9045774936676025,per position,farneback,none,8
+ucf101,"SVM inference (sdmd, 198 dims)",cpu,0.29093456268310547,per clip,farneback,none,8
+ucf101,"SVM inference (tsfA, 216 dims)",cpu,0.3251223564147949,per clip,farneback,none,8
+hmdb51,"SVM inference (sdmd, 198 dims)",cpu,0.3944826126098633,per clip,farneback,none,8
+hmdb51,"SVM inference (tsfA, 216 dims)",cpu,0.32059717178344727,per clip,farneback,none,8

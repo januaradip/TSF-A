@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "TSF-A: temporal stability as a reliability channel for motion descriptors"
+authors:
+  - family-names: Putra
+    given-names: Januar Adi
+    orcid: "https://orcid.org/0000-0002-4790-378X"
+  - family-names: Suciati
+    given-names: Nanik
+  - family-names: Fatichah
+    given-names: Chastine
+license: MIT
+repository-code: "https://github.com/januaradip/TSF-A"

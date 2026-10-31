@@ -1,0 +1,39 @@
+dataset,stage,device,ms,unit,backbone,gpu,cpu_threads
+ucf101,decode + resize,cpu,0.9034991246685242,per frame,,NVIDIA A100-SXM4-40GB,12
+ucf101,flow farneback,cpu,3.7628926833470664,per flow pair,,NVIDIA A100-SXM4-40GB,12
+ucf101,SDMD 3x3,cuda,0.1433544158935547,per position,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,confidence C (warp + C),cuda,0.06645798683166504,per position,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,TSF-A channel (C + cell means),cuda,0.12231779098510742,per position,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,TSF blend + SDMD,cuda,0.4178733825683594,per position,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,HOOF 3x3,cuda,0.016259193420410156,per position,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,MBH 3x3,cuda,0.05924630165100098,per position,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,forward-backward C,cuda,0.01616382598876953,per position,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,flow raft,gpu,6.070758819580078,per flow pair,,NVIDIA A100-SXM4-40GB,12
+ucf101,SDMD 3x3,cuda,0.11789679527282715,per position,raft,NVIDIA A100-SXM4-40GB,12
+ucf101,confidence C (warp + C),cuda,0.0619661808013916,per position,raft,NVIDIA A100-SXM4-40GB,12
+ucf101,TSF-A channel (C + cell means),cuda,0.1012272834777832,per position,raft,NVIDIA A100-SXM4-40GB,12
+ucf101,TSF blend + SDMD,cuda,0.42716073989868164,per position,raft,NVIDIA A100-SXM4-40GB,12
+ucf101,HOOF 3x3,cuda,0.017338275909423828,per position,raft,NVIDIA A100-SXM4-40GB,12
+ucf101,MBH 3x3,cuda,0.05788373947143555,per position,raft,NVIDIA A100-SXM4-40GB,12
+ucf101,forward-backward C,cuda,0.016464948654174805,per position,raft,NVIDIA A100-SXM4-40GB,12
+hmdb51,decode + resize,cpu,1.1621883495099279,per frame,,NVIDIA A100-SXM4-40GB,12
+hmdb51,flow farneback,cpu,3.423448324203491,per flow pair,,NVIDIA A100-SXM4-40GB,12
+hmdb51,SDMD 3x3,cuda,0.14244985580444336,per position,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,confidence C (warp + C),cuda,0.06649398803710938,per position,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,TSF-A channel (C + cell means),cuda,0.12119197845458984,per position,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,TSF blend + SDMD,cuda,0.4136373996734619,per position,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,HOOF 3x3,cuda,0.0162355899810791,per position,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,MBH 3x3,cuda,0.059144020080566406,per position,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,forward-backward C,cuda,0.016140460968017578,per position,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,flow raft,gpu,5.496540387471517,per flow pair,,NVIDIA A100-SXM4-40GB,12
+hmdb51,SDMD 3x3,cuda,0.11764168739318848,per position,raft,NVIDIA A100-SXM4-40GB,12
+hmdb51,confidence C (warp + C),cuda,0.06258201599121094,per position,raft,NVIDIA A100-SXM4-40GB,12
+hmdb51,TSF-A channel (C + cell means),cuda,0.10122847557067871,per position,raft,NVIDIA A100-SXM4-40GB,12
+hmdb51,TSF blend + SDMD,cuda,0.42092323303222656,per position,raft,NVIDIA A100-SXM4-40GB,12
+hmdb51,HOOF 3x3,cuda,0.01777482032775879,per position,raft,NVIDIA A100-SXM4-40GB,12
+hmdb51,MBH 3x3,cuda,0.06227850914001465,per position,raft,NVIDIA A100-SXM4-40GB,12
+hmdb51,forward-backward C,cuda,0.02338385581970215,per position,raft,NVIDIA A100-SXM4-40GB,12
+ucf101,"SVM inference (sdmd, 198 dims)",cpu,0.5367112159729004,per clip,farneback,NVIDIA A100-SXM4-40GB,12
+ucf101,"SVM inference (tsfA, 216 dims)",cpu,0.573235034942627,per clip,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,"SVM inference (sdmd, 198 dims)",cpu,0.5862360000610352,per clip,farneback,NVIDIA A100-SXM4-40GB,12
+hmdb51,"SVM inference (tsfA, 216 dims)",cpu,0.6382451057434082,per clip,farneback,NVIDIA A100-SXM4-40GB,12
