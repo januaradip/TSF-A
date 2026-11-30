@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article."
-title: "TSF-A: temporal stability as a reliability channel for motion descriptors"
+title: "Temporal stability as a low-cost reliability channel for compact optical-flow motion descriptors in resource-constrained action recognition"
 authors:
   - family-names: Putra
     given-names: Januar Adi
