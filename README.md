@@ -100,9 +100,9 @@ Google Drive so that interrupted sessions resume where they stopped.
 
 ```bibtex
 @article{putra2026tsfa,
-  author  = {Putra, Januar Adi and Suciati, Nanik and Fatichah, Chastine},
-  title   = {Temporal Stability as a Reliability Channel for Spatially Decomposed Motion Descriptors in Optical-Flow-Based Action Recognition},
-  journal = {IEEE Access},
+  author  = {Putra, Januar Adi and Suciati, Nanik, Fatichah, Chastine, and Adni, Dini},
+  title   = {Temporal stability as a low-cost reliability channel for compact optical-flow motion descriptors in resource-constrained action recognition},
+  journal = {Result in Engineering},
   year    = {2026},
   note    = {submitted}
 }
