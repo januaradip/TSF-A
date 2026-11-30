@@ -2,7 +2,7 @@
 
 Code, protocol and results of the article
 
-> J. A. Putra, N. Suciati, and C. Fatichah, "Temporal Stability as a Reliability Channel for Spatially Decomposed Motion Descriptors in Optical-Flow-Based Action Recognition," submitted to *IEEE Access*, 2026.
+> J. A. Putra, N. Suciati, C. Fatichah, and D.Adni, "Temporal stability as a low-cost reliability channel for compact optical-flow motion descriptors in resource-constrained action recognition",  submitted to *Result in Engineering*, 2026.
 
 Hand-crafted optical-flow descriptors are cheap and interpretable, but they trust every flow vector equally. TSF-A keeps the
 descriptor of the raw flow and appends, for each grid cell, how stable the flow is over the neighbouring frames:
